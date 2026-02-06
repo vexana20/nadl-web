@@ -1,0 +1,192 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ======================
+   NADL ADMIN CUSTOM UI
+====================== */
+
+body {
+    background: #f6f3ee;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+
+.btn {
+    padding: 12px 18px;
+    border-radius: 12px;
+    background: #e6dccf;
+    color: #3b2b20;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.btn-primary {
+    background: #5b3a29; /* mahogany */
+    color: #ffffff;
+}
+body { outline: 5px solid red !important; }
+/* ===== NADL ADMIN UPGRADE ===== */
+:root{
+  --cream:#f6f3ee;
+  --cream-2:#efe7dc;
+  --mahogany:#5b3a29;
+  --mahogany-2:#7a4b34;
+  --text:#2b211b;
+  --muted:#7b6a60;
+  --line: rgba(0,0,0,.08);
+}
+
+body { background: var(--cream); color: var(--text); }
+
+.card{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:18px;
+  padding:20px;
+  box-shadow: 0 12px 30px rgba(43,33,27,.08);
+}
+
+.card-title{
+  font-size:18px;
+  font-weight:800;
+  letter-spacing:.2px;
+}
+
+.subtle{
+  color:var(--muted);
+  font-size:13px;
+}
+
+.btn{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:10px 14px;
+  border-radius:14px;
+  border:1px solid var(--line);
+  background: var(--cream-2);
+  color: var(--text);
+  font-weight:700;
+  text-decoration:none;
+  transition:.2s;
+}
+.btn:hover{ transform: translateY(-1px); box-shadow: 0 10px 18px rgba(0,0,0,.08); }
+
+.btn-primary{
+  background: linear-gradient(135deg, var(--mahogany), var(--mahogany-2));
+  color:#fff;
+  border-color: rgba(0,0,0,.06);
+}
+.btn-danger{
+  background:#ef4444;
+  color:#fff;
+  border-color: rgba(0,0,0,.06);
+}
+.btn-ghost{
+  background: transparent;
+}
+
+.table{
+  width:100%;
+  border-collapse:separate;
+  border-spacing:0 10px;
+}
+.table thead th{
+  text-align:left;
+  font-size:12px;
+  color:var(--muted);
+  font-weight:800;
+  text-transform:uppercase;
+  letter-spacing:.12em;
+  padding:8px 12px;
+}
+.table tbody tr{
+  background:#fff;
+  border:1px solid var(--line);
+  box-shadow: 0 10px 20px rgba(0,0,0,.04);
+}
+.table tbody td{
+  padding:14px 12px;
+  border-top:1px solid transparent;
+  border-bottom:1px solid transparent;
+}
+.table tbody tr td:first-child{ border-radius:14px 0 0 14px; }
+.table tbody tr td:last-child{ border-radius:0 14px 14px 0; }
+
+.badge{
+  display:inline-flex;
+  align-items:center;
+  padding:6px 10px;
+  border-radius:999px;
+  font-size:12px;
+  font-weight:800;
+  border:1px solid var(--line);
+}
+.badge-ok{ background:#ecfdf5; color:#065f46; }
+.badge-low{ background:#fff7ed; color:#9a3412; }
+.badge-out{ background:#fef2f2; color:#991b1b; }
+
+.kpi{
+  display:grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap:12px;
+}
+@media (max-width: 900px){
+  .kpi{ grid-template-columns:1fr; }
+}
+.kpi .k{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:18px;
+  padding:16px;
+  box-shadow: 0 12px 30px rgba(0,0,0,.05);
+}
+.kpi .k .label{ color:var(--muted); font-weight:800; font-size:12px; letter-spacing:.12em; text-transform:uppercase; }
+.kpi .k .value{ font-size:26px; font-weight:900; margin-top:6px; }
+:root{
+  --nadl-bg: #f6f2ee;       /* beige */
+  --nadl-card: rgba(131, 216, 34, 0.75);
+  --nadl-border: rgba(15,23,42,.08);
+  --nadl-ink: #0f172a;
+  --nadl-muted: rgba(15,23,42,.6);
+  --nadl-accent: #4b2d24;   /* mahogany */
+}
+
+.nadl-card{
+  background: var(--nadl-card);
+  border: 1px solid var(--nadl-border);
+  backdrop-filter: blur(10px);
+}
+:root{
+  --nadl-bg: #f6f2ee;       /* beige */
+  --nadl-card: rgba(255,255,255,.78);
+  --nadl-border: rgba(15,23,42,.10);
+  --nadl-ink: #0f172a;
+  --nadl-muted: rgba(15,23,42,.60);
+  --nadl-accent: #4b2d24;   /* mahogany */
+}
+
+.nadl-card{
+  background: var(--nadl-card);
+  border: 1px solid var(--nadl-border);
+  backdrop-filter: blur(10px);
+}
+
+.nadl-link{
+  border: 1px solid transparent;
+}
+.nadl-link:hover{
+  background: rgba(255,255,255,.85);
+  border-color: var(--nadl-border);
+}
+.nadl-link-active{
+  background: rgba(75,45,36,.10);
+  border-color: rgba(75,45,36,.25);
+  color: var(--nadl-accent);
+}
